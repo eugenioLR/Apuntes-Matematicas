@@ -8,17 +8,73 @@
         "type": "tabs",
         "children": [
           {
+            "id": "98f380a28a70b9e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apuntes/Funciones de una Variable/1. Números Naturales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Números Naturales"
+            }
+          },
+          {
+            "id": "583109c7299f0ed9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Demostración - No existe natural menor que 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Demostración - No existe natural menor que 1"
+            }
+          },
+          {
+            "id": "20205e6aaa766e19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Cancelativa de la suma en N.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Demostración - Cancelativa de la suma en N"
+            }
+          },
+          {
+            "id": "8fa8cb525843dfb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Conmutatividad de la suma en N.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Demostración - Conmutatividad de la suma en N"
+            }
+          },
+          {
             "id": "8180b06564344d17",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas, y Subespacios.md",
+                "file": "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Asociatividad de la suma en N.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3.3 Ecuaciones paramétricas e implícitas, y Subespacios"
+              "title": "Demostración - Asociatividad de la suma en N"
             }
           }
         ]
@@ -198,42 +254,43 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8180b06564344d17",
+  "active": "98f380a28a70b9e1",
   "lastOpenFiles": [
+    "Demostración - No existe natural menor que 1.md",
+    "Apuntes/Funciones de una Variable/1. Números Naturales.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Asociatividad de la suma en N.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Cancelativa de la suma en N.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Conmutatividad de la suma en N.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1",
+    "Apuntes/Funciones de una Variable/Demostraciones",
+    "Apuntes/Funciones de una Variable/14. Series de números reales.md",
+    "Apuntes/Funciones de una Variable/12. Fórmula de Taylor.md",
+    "Apuntes/Funciones de una Variable/13. Límites superior e inferior de una sucesion.md",
+    "Apuntes/Funciones de una Variable/8. Límites de funciones.md",
+    "Apuntes/Funciones de una Variable/7. Topoloigía en los reales.md",
+    "Apuntes/Funciones de una Variable/4. Sucesiones y Construcción de los Números Reales.md",
+    "Apuntes/Funciones de una Variable/6. Límites infinitos y la recta real ampliada.md",
+    "Apuntes/Funciones de una Variable/5. Números reales.md",
+    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
+    "Apuntes/Funciones de una Variable/11. Funciones derivables en intervalos.md",
+    "Apuntes/Funciones de una Variable/10. Funciones derivables.md",
+    "Apuntes/Funciones de una Variable/15. Series de números reales II.md",
+    "Apuntes/Funciones de una Variable/3. Números Racionales.md",
+    "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas, y Subespacios.md",
     "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
     "Apuntes/Algebra Lineal/3.1 Espacios vectoriales.md",
-    "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas, y Subespacios.md",
     "Apuntes/Algebra Lineal/3.2. Rango, subespacios y cambios de base.md",
     "extra/Teoría de la información",
     "extra/Teoría de control",
     "extra/Teoría de la señal",
     "extra",
     "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
-    "Apuntes/Funciones de una Variable/1. Números Naturales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3. Relaciones, Aplicaciones y Cardinalidad.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
-    "Apuntes/Funciones de una Variable/7. Topoloigía en los reales.md",
-    "Apuntes/Funciones de una Variable/6. Límites infinitos y la recta real ampliada.md",
-    "Apuntes/Funciones de una Variable/5. Números reales.md",
-    "Apuntes/Funciones de una Variable/4. Sucesiones y Construcción de los Números Reales.md",
-    "Apuntes/Funciones de una Variable/3. Números Racionales.md",
-    "Apuntes/Funciones de una Variable/2. Números Enteros.md",
-    "Apuntes/Geometría Básica/1. Espacios métricos.md",
-    "Apuntes/Algebra Lineal/1.1 Mátrices y Operaciones Básicas.md",
-    "Apuntes/Algebra Lineal/1.3 Invertibilidad y Determinantes.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3. Producto Cartesiano y Relaciones.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2. Introducción a la Lógica de Primer Orden.md",
-    "Apuntes/Funciones de una Variable/15. Series de números reales II.md",
-    "Apuntes/Funciones de una Variable/14. Series de números reales.md",
-    "Apuntes/Funciones de una Variable/13. Límites superior e inferior de una sucesion.md",
-    "Apuntes/Funciones de una Variable/12. Fórmula de Taylor.md",
     "Apuntes/Matematica Discreta",
     "Apuntes/Cálculo de Probabilidades/transcripciones",
     "Apuntes/Análisis Numérico Matricial e Interpolación",
-    "Apuntes/Geometría Básica",
-    "Apuntes/Funciones de varias Variables",
-    "Apuntes/Cálculo de Probabilidades"
+    "Apuntes/Geometría Básica"
   ]
 }
