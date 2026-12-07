@@ -1,4 +1,4 @@
-## B.1 Notación y herramientas
+## Notación y herramientas
 Una **distribución** es un modelo de $P\{X = k\}$ que aparece una y otra vez. Escribimos $X \sim \mathcal{D}$ para indicar que $X$ tiene distribución $\mathcal{D}$, y llamamos **función de masa** a $p_k = P\{X = k\}$.
 
 > **Relacionado:** Variables aleatorias, distribución y esperanza en [[4. Variables aleatorias y esperanza]]. Los recuentos usados aquí están en [[A. Combinatoria]].
@@ -6,14 +6,14 @@ Una **distribución** es un modelo de $P\{X = k\}$ que aparece una y otra vez. E
 > [!info] Clave
 > Para calcular esperanzas, lo más eficaz suele ser descomponer $X$ como suma de indicatrices $X = \sum_i I_{A_i}$ y aplicar linealidad: $\mathbb{E}[X] = \sum_i P(A_i)$, **aunque los $A_i$ no sean independientes**.
 
-## B.2 Uniforme discreta
+## Uniforme discreta
 **Modela:** Un valor elegido al azar entre $n$ valores igualmente probables (un dado, una carta). Es la regla de Laplace vista como variable aleatoria.
 
 $X \sim \mathcal{U}\{1, \cdots, n\}$:
 $$ P\{X = k\} = \frac{1}{n} \quad k = 1, \cdots, n $$
 $$ \mathbb{E}[X] = \frac{n+1}{2} \qquad \operatorname{Var}(X) = \frac{n^2 - 1}{12} $$
 
-## B.3 Bernoulli
+## Bernoulli
 **Modela:** Un único experimento con dos resultados, **éxito** (valor $1$) con probabilidad $p$ y **fracaso** (valor $0$) con probabilidad $q = 1 - p$. Toda indicatriz $I_A$ es Bernoulli con $p = P(A)$.
 
 $X \sim \operatorname{Ber}(p)$:
@@ -21,7 +21,7 @@ $$ P\{X = 1\} = p \qquad P\{X = 0\} = 1 - p $$
 $$ \mathbb{E}[X] = p \qquad \operatorname{Var}(X) = p(1-p) $$
 (Como $X^2 = X$, se tiene $\mathbb{E}[X^2] = p$.)
 
-## B.4 Binomial
+## Binomial
 **Modela:** El número de éxitos en $n$ repeticiones **independientes** de un mismo experimento de Bernoulli de parámetro $p$ (por ejemplo, número de caras en $n$ lanzamientos, o extracciones **con reemplazamiento**).
 
 $X \sim \operatorname{Bin}(n, p)$:
@@ -35,7 +35,7 @@ $$ \mathbb{E}[X] = np \qquad \operatorname{Var}(X) = np(1-p) $$
 
 > **Relacionado:** Repeticiones independientes y espacio producto en [[3. Probabilidad condicionada e independencia]].
 
-## B.5 Geométrica
+## Geométrica
 **Modela:** El número de ensayos de Bernoulli independientes necesarios hasta obtener el **primer éxito** (por ejemplo, lanzar un dado hasta sacar un $6$).
 
 $X \sim \operatorname{Geo}(p)$:
@@ -50,7 +50,7 @@ $$ P\{X > m + n \mid X > m\} = P\{X > n\} $$
 > [!warning] Cuidado
 > Algunos textos definen la geométrica como el número de **fracasos** antes del primer éxito, $Y = X - 1$, con soporte $\{0, 1, \cdots\}$, $P\{Y = k\} = (1-p)^k p$ y $\mathbb{E}[Y] = \frac{1-p}{p}$. Conviene comprobar qué convenio usa cada enunciado.
 
-## B.6 Binomial negativa (Pascal)
+## Binomial negativa (Pascal)
 **Modela:** El número de ensayos de Bernoulli independientes necesarios hasta obtener el **$r$-ésimo éxito**. Generaliza la geométrica ($r = 1$).
 
 $X \sim \operatorname{BN}(r, p)$:
@@ -58,7 +58,7 @@ $$ P\{X = k\} = \binom{k-1}{r-1} p^r (1-p)^{k-r} \quad k = r, r+1, \cdots $$
 (El $k$-ésimo ensayo es un éxito y en los $k-1$ anteriores hay exactamente $r - 1$ éxitos.) Como $X$ es suma de $r$ geométricas independientes (las esperas entre éxitos consecutivos):
 $$ \mathbb{E}[X] = \frac{r}{p} \qquad \operatorname{Var}(X) = \frac{r(1-p)}{p^2} $$
 
-## B.7 Hipergeométrica
+## Hipergeométrica
 **Modela:** El número de éxitos al extraer $n$ elementos **sin reemplazamiento** de una población de $N$ elementos, de los que $K$ son "éxitos" (por ejemplo, número de bolas rojas en una mano de $n$ bolas sacadas de una urna).
 
 $X \sim \operatorname{HG}(N, K, n)$:
@@ -71,7 +71,7 @@ $$ \mathbb{E}[X] = np \qquad \operatorname{Var}(X) = np(1-p) \, \frac{N-n}{N-1} 
 > [!info] Relación con la binomial
 > La única diferencia con $\operatorname{Bin}(n, p)$ es el reemplazamiento. La esperanza coincide; la varianza es menor por el factor $\frac{N-n}{N-1}$, que tiende a $1$ cuando $N \to \infty$ con $n$ fijo. Para poblaciones grandes, $\operatorname{HG}(N, K, n) \approx \operatorname{Bin}(n, K/N)$.
 
-## B.8 Poisson
+## Poisson
 **Modela:** El número de sucesos "raros" que ocurren en un intervalo de tiempo o espacio, cuando hay muchas oportunidades independientes y cada una tiene probabilidad pequeña (llamadas recibidas en una hora, erratas en una página). El parámetro $\lambda > 0$ es el número medio de sucesos.
 
 $X \sim \operatorname{Poisson}(\lambda)$:
@@ -86,7 +86,7 @@ $$ \binom{n}{k} p_n^k (1 - p_n)^{n-k} \longrightarrow e^{-\lambda} \frac{\lambda
 
 > **Relacionado:** El límite usa $\left(1 - \frac{\lambda}{n}\right)^n \to e^{-\lambda}$ y la serie exponencial. Véase [[14. Series de números reales]].
 
-## B.9 Resumen
+## Resumen
 | Distribución | Modela | $P\{X = k\}$ | $\mathbb{E}[X]$ | $\operatorname{Var}(X)$ |
 |---|---|---|---|---|
 | $\mathcal{U}\{1, \cdots, n\}$ | Valor equiprobable | $\frac{1}{n}$ | $\frac{n+1}{2}$ | $\frac{n^2-1}{12}$ |

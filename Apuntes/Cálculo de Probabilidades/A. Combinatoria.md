@@ -1,4 +1,4 @@
-## A.1 Principios básicos de recuento
+## Principios básicos de recuento
 Las técnicas de recuento permiten calcular $|A|$ y $|\Omega|$ para aplicar la regla de Laplace sin enumerar los elementos uno a uno.
 
 > **Relacionado:** Regla de Laplace en [[1. Modelo discreto de la probabilidad]]. Cardinalidad de conjuntos finitos en [[3. Relaciones, Aplicaciones y Cardinalidad]].
@@ -15,7 +15,7 @@ $$ |A_1 \times A_2 \times \cdots \times A_k| = \prod_{i=1}^k |A_i| $$
 > [!info] Clave
 > Para clasificar un problema de recuento hay que preguntarse: **¿importa el orden?** y **¿se pueden repetir elementos?**
 
-## A.2 Variaciones y permutaciones
+## Variaciones y permutaciones
 Seleccionamos $k$ elementos de un conjunto de $n$ elementos **importando el orden**, es decir, contamos $k$-tuplas $(a_1, \cdots, a_k)$.
 
 ### Variaciones sin repetición
@@ -36,7 +36,7 @@ Número de ordenaciones de $n$ objetos en los que hay $k$ tipos, con $n_i$ objet
 $$ PR_n^{n_1, \cdots, n_k} = \frac{n!}{n_1! \, n_2! \cdots n_k!} $$
 Se divide $n!$ entre las $n_i!$ reordenaciones internas de cada tipo, que producen la misma secuencia.
 
-## A.3 Combinaciones
+## Combinaciones
 Seleccionamos $k$ elementos de un conjunto de $n$ elementos **sin importar el orden**.
 
 ### Combinaciones sin repetición
@@ -60,7 +60,7 @@ Cada multiconjunto se codifica como una secuencia de $k$ estrellas y $n-1$ barra
 | **Importa el orden** | $V_{n,k} = \frac{n!}{(n-k)!}$ | $VR_{n,k} = n^k$ |
 | **No importa el orden** | $C_{n,k} = \binom{n}{k}$ | $CR_{n,k} = \binom{n+k-1}{k}$ |
 
-## A.4 Propiedades de los coeficientes binomiales
+## Propiedades de los coeficientes binomiales
 Para $n, k \in \mathbb{N} \cup \{0\}$:
 - **Simetría:** Elegir los $k$ que entran equivale a elegir los $n-k$ que quedan fuera:
 $$ \binom{n}{k} = \binom{n}{n-k} $$
@@ -85,7 +85,7 @@ Para $x, y$ en un anillo conmutativo y $n \in \mathbb{N}$:
 $$ (x+y)^n = \sum_{k=0}^n \binom{n}{k} x^k y^{n-k} $$
 Al desarrollar el producto de $n$ factores $(x+y)$, el monomio $x^k y^{n-k}$ aparece tantas veces como formas de elegir los $k$ factores que aportan $x$. Con $x = y = 1$ y con $x = -1, y = 1$ se obtienen las dos sumas anteriores.
 
-## A.5 Coeficientes multinomiales
+## Coeficientes multinomiales
 Generalizan el coeficiente binomial al reparto de $n$ elementos distintos en $k$ grupos etiquetados de tamaños $n_1, \cdots, n_k$ con $n_1 + \cdots + n_k = n$:
 $$ \binom{n}{n_1, n_2, \cdots, n_k} = \frac{n!}{n_1! \, n_2! \cdots n_k!} = \binom{n}{n_1}\binom{n-n_1}{n_2}\cdots\binom{n_k}{n_k} $$
 La última igualdad corresponde a elegir sucesivamente cada grupo (regla del producto). Coincide con $PR_n^{n_1, \cdots, n_k}$: asignar a cada posición la etiqueta de su grupo es ordenar una palabra con $n_i$ letras iguales a $i$. Para $k = 2$, $\binom{n}{m, n-m} = \binom{n}{m}$.
