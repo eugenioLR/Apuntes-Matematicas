@@ -4,21 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "6b2f829b74cc89d2",
+        "id": "0c46d9c649491917",
         "type": "tabs",
         "children": [
           {
-            "id": "8180b06564344d17",
+            "id": "5046f91bddaa2a9a",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "bases",
               "state": {
-                "aFile": "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2. Introducción a la Lógica de Primer Orden.md",
-                "bFile": "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2. Introducción a la Lógica de Primer Orden.md",
-                "aRef": ""
+                "file": "Sin título.base",
+                "viewName": "Vista"
               },
-              "icon": "diff",
-              "title": "Diff: 2.2. Introducción a la Lógica de Primer Orden  (Working Tree)"
+              "icon": "lucide-table",
+              "title": "Sin título"
             }
           }
         ]
@@ -199,8 +198,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8180b06564344d17",
+  "active": "2ad3a350191777eb",
   "lastOpenFiles": [
+    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
+    "Sin título.base",
     "extra/Teoría de control/Sin título.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
     "extra/Teoría de control",
@@ -228,14 +229,11 @@
     "Apuntes/Funciones de una Variable/1. Números Naturales.md",
     "Apuntes/Cálculo de Probabilidades/1. Modelo discreto de la probabilidad.md",
     "Apuntes/Cálculo de Probabilidades/2. Extensiones del modelo.md",
-    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
-    "Apuntes/Funciones de una Variable/13. Límites superior e inferior de una sucesion.md",
     "Apuntes/Matematica Discreta",
     "Apuntes/Cálculo de Probabilidades/transcripciones",
     "Apuntes/Análisis Numérico Matricial e Interpolación",
     "Apuntes/Funciones de varias Variables",
     "Apuntes/Cálculo de Probabilidades",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números",
-    "Apuntes/Funciones de una Variable"
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números"
   ]
 }
