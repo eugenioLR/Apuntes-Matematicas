@@ -4,20 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0c46d9c649491917",
+        "id": "a93c86360a80d5db",
         "type": "tabs",
         "children": [
           {
-            "id": "5046f91bddaa2a9a",
+            "id": "4ddc86b63c6bd1b3",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Sin título.base",
-                "viewName": "Vista"
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4. Homomorfismos.md",
+                "mode": "source",
+                "source": true
               },
-              "icon": "lucide-table",
-              "title": "Sin título"
+              "icon": "lucide-file",
+              "title": "4.4. Homomorfismos"
             }
           }
         ]
@@ -198,40 +199,40 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2ad3a350191777eb",
+  "active": "4ddc86b63c6bd1b3",
   "lastOpenFiles": [
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4. Homomorfismos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.3. Estructuras algebraicas ordenadas.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2. Anillos y Cuerpos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.1. Operaciones internas y Grupos.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - No existe natural menor que 1.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Conmutatividad de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Cancelativa de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Asociatividad de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1",
-    "Apuntes/Funciones de una Variable/Demostraciones",
-    "Apuntes/Cálculo de Probabilidades/B. Distribuciones de probabilidad discretas.md",
-    "Apuntes/Cálculo de Probabilidades/4. Variables aleatorias y esperanza.md",
-    "Apuntes/Cálculo de Probabilidades/3. Probabilidad condicionada e independencia.md",
-    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
-    "Sin título.base",
-    "extra/Teoría de control/Sin título.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
-    "extra/Teoría de control",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
-    "extra",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3. Relaciones, Aplicaciones y Cardinalidad.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3. Producto Cartesiano y Relaciones.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2. Introducción a la Lógica de Primer Orden.md",
-    "README.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
-    "Apuntes/Geometría Básica/1. Espacios métricos.md",
-    "Apuntes/Geometría Básica",
+    "Apuntes/Funciones de una Variable/4. Sucesiones y Construcción de los Números Reales.md",
+    "Apuntes/Funciones de una Variable/3. Números Racionales.md",
+    "Apuntes/Funciones de una Variable/2. Números Enteros.md",
+    "Apuntes/Funciones de una Variable/1. Números Naturales.md",
     "Apuntes/Funciones de una Variable/12. Fórmula de Taylor.md",
+    "Apuntes/Funciones de una Variable/13. Límites superior e inferior de una sucesion.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4. Homomorfismos.md",
+    "Apuntes/Geometría Básica/1. Espacios métricos.md",
+    "Apuntes/Funciones de una Variable/6. Límites infinitos y la recta real ampliada.md",
+    "Apuntes/Funciones de una Variable/5. Números reales.md",
+    "Apuntes/Funciones de una Variable/7. Topoloigía en los reales.md",
+    "Apuntes/Funciones de una Variable/15. Series de números reales II.md",
+    "Apuntes/Funciones de una Variable/14. Series de números reales.md",
     "Apuntes/Funciones de una Variable/11. Funciones derivables en intervalos.md",
     "Apuntes/Funciones de una Variable/10. Funciones derivables.md",
-    "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas, y Subespacios.md",
-    "Apuntes/Algebra Lineal/3.2. Rango, subespacios y cambios de base.md",
+    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
+    "Apuntes/Funciones de una Variable/8. Límites de funciones.md",
+    "Sin título.base",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1",
+    "Apuntes/Funciones de una Variable/Demostraciones",
+    "extra/Teoría de control",
+    "extra",
+    "Apuntes/Geometría Básica",
     "Apuntes/Matematica Discreta",
     "Apuntes/Cálculo de Probabilidades/transcripciones",
     "Apuntes/Análisis Numérico Matricial e Interpolación",
