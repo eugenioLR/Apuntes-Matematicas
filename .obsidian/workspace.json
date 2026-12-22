@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
-                "mode": "preview",
-                "source": true
+                "file": "Apuntes/Algebra Lineal/4.1 Aplicaciones lineales.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "4.2 Matriz de una aplicación lineal"
+              "title": "4.1 Aplicaciones lineales"
             }
           }
         ]
@@ -200,7 +200,12 @@
   },
   "active": "0c617a0868296e57",
   "lastOpenFiles": [
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.4 Cardinalidad.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.3 Aplicaciones.md",
+    "3.1. Relaciones de equivalencia.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.2 Relaciones de orden.md",
+    "Apuntes/Algebra Lineal/3.2. Rango, subespacios y cambios de base.md",
+    "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
     "Apuntes/Cálculo de Probabilidades/A. Combinatoria.md",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
@@ -212,8 +217,6 @@
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2. Anillos y Cuerpos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.1. Operaciones internas y Grupos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3. Relaciones, Aplicaciones y Cardinalidad.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.4 Cardinalidad.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.2 Relaciones de orden.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.1 Relaciones de equivalencia.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3. Producto Cartesiano y Relaciones.md",
@@ -227,8 +230,6 @@
     "Apuntes/Funciones de una Variable/3. Números Racionales.md",
     "Apuntes/Funciones de una Variable/2. Números Enteros.md",
     "Apuntes/Funciones de una Variable/1. Números Naturales.md",
-    "Apuntes/Cálculo de Probabilidades/B. Distribuciones de probabilidad discretas.md",
-    "Apuntes/Cálculo de Probabilidades/3. Probabilidad condicionada e independencia.md",
     "extra/Teoría de categorías.md.tmp.98666.fc9c3a2b638a",
     "style.txt.tmp.98666.fee8281d375b",
     "style.txt.tmp.98666.83457867e5a5",
