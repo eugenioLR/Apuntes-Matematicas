@@ -1,7 +1,7 @@
 ## Principios básicos de recuento
 Las técnicas de recuento permiten calcular $|A|$ y $|\Omega|$ para aplicar la regla de Laplace sin enumerar los elementos uno a uno.
 
-> **Relacionado:** Regla de Laplace en [[1. Modelo discreto de la probabilidad]]. Cardinalidad de conjuntos finitos en [[3. Relaciones, Aplicaciones y Cardinalidad]].
+> **Relacionado:** Regla de Laplace en [[1. Modelo discreto de la probabilidad]]. Cardinalidad de conjuntos finitos en [[3.4 Cardinalidad]].
 
 ### Regla de la suma
 Si una tarea puede realizarse de una de $k$ formas excluyentes, y la forma $i$-ésima admite $n_i$ maneras, el total es $n_1 + \cdots + n_k$. En términos de conjuntos, si $A_1, \cdots, A_k$ son disjuntos dos a dos:

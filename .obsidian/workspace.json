@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Algebra Lineal/4.4 El espacio dual.md",
+                "file": "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "4.4 El espacio dual"
+              "title": "4.2 Matriz de una aplicación lineal"
             }
           }
         ]
@@ -200,32 +200,35 @@
   },
   "active": "0c617a0868296e57",
   "lastOpenFiles": [
-    "Apuntes/Algebra Lineal/4.3 Proyecciones y simetrías.md",
-    "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
-    "Apuntes/Algebra Lineal/4.1 Aplicaciones lineales.md",
-    "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas, y Subespacios.md",
-    "Apuntes/Algebra Lineal/3.2. Rango, subespacios y cambios de base.md",
-    "Apuntes/Algebra Lineal/3.1 Espacios vectoriales.md",
-    "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
-    "Apuntes/Algebra Lineal/2.1 Sistemas lineales.md",
-    "Apuntes/Algebra Lineal/1.3 Invertibilidad y Determinantes.md",
-    "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
-    "Apuntes/Algebra Lineal/1.1 Mátrices y Operaciones Básicas.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.1. Operaciones internas y Grupos.md",
-    "Apuntes/Algebra Lineal/4.4 El espacio dual.md",
-    "README.md",
-    "Apuntes/Funciones de una Variable/7. Topoloigía en los reales.md",
-    "Apuntes/Funciones de una Variable/6. Límites infinitos y la recta real ampliada.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.3 Aplicaciones.md",
+    "Apuntes/Cálculo de Probabilidades/A. Combinatoria.md",
+    "media/3.3 factorización canónica.svg",
+    "media/3.3 factorización.svg",
+    "media/3.3 composición.svg",
+    "media",
+    "Apuntes/Cálculo de Probabilidades/4. Variables aleatorias y esperanza.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4. Homomorfismos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.3. Estructuras algebraicas ordenadas.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2. Anillos y Cuerpos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.1. Operaciones internas y Grupos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3. Relaciones, Aplicaciones y Cardinalidad.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.4 Cardinalidad.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.2 Relaciones de orden.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.1 Relaciones de equivalencia.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3. Producto Cartesiano y Relaciones.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2. Introducción a la Lógica de Primer Orden.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
-    "Apuntes/Funciones de una Variable/4. Sucesiones y Construcción de los Números Reales.md",
-    "Apuntes/Funciones de una Variable/10. Funciones derivables.md",
-    "Apuntes/Funciones de una Variable/9. Funciones continuas.md",
-    "Apuntes/Funciones de una Variable/11. Funciones derivables en intervalos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
+    "Apuntes/Geometría Básica/1. Espacios métricos.md",
     "Apuntes/Funciones de una Variable/8. Límites de funciones.md",
     "Apuntes/Funciones de una Variable/5. Números reales.md",
+    "Apuntes/Funciones de una Variable/4. Sucesiones y Construcción de los Números Reales.md",
+    "Apuntes/Funciones de una Variable/3. Números Racionales.md",
+    "Apuntes/Funciones de una Variable/2. Números Enteros.md",
+    "Apuntes/Funciones de una Variable/1. Números Naturales.md",
+    "Apuntes/Cálculo de Probabilidades/B. Distribuciones de probabilidad discretas.md",
+    "Apuntes/Cálculo de Probabilidades/3. Probabilidad condicionada e independencia.md",
     "extra/Teoría de categorías.md.tmp.98666.fc9c3a2b638a",
     "style.txt.tmp.98666.fee8281d375b",
     "style.txt.tmp.98666.83457867e5a5",
@@ -234,7 +237,6 @@
     "extra/Teoría de la información",
     "extra/Teoría de control",
     "extra/Teoría de la señal",
-    "extra",
-    "Apuntes/Matematica Discreta"
+    "extra"
   ]
 }
