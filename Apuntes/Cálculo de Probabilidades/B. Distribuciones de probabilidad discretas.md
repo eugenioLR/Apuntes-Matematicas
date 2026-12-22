@@ -47,6 +47,8 @@ $$ \mathbb{E}[X] = \frac{1}{p} \qquad \operatorname{Var}(X) = \frac{1-p}{p^2} $$
 $$ P\{X > m + n \mid X > m\} = P\{X > n\} $$
   Haber fallado $m$ veces no cambia lo que queda por esperar. Es la única distribución en $\mathbb{N}$ con esta propiedad.
 
+> **Relacionado:** Que las probabilidades sumen $1$ es la serie geométrica de razón $1 - p$. Véase [[14. Series de números reales]].
+
 > [!warning] Cuidado
 > Algunos textos definen la geométrica como el número de **fracasos** antes del primer éxito, $Y = X - 1$, con soporte $\{0, 1, \cdots\}$, $P\{Y = k\} = (1-p)^k p$ y $\mathbb{E}[Y] = \frac{1-p}{p}$. Conviene comprobar qué convenio usa cada enunciado.
 
