@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3.2 Rango, subespacios y cambios de base"
+              "title": "A. Teoría de modelos"
             }
           }
         ],
@@ -178,7 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/B. Teoría de categorías.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,8 +218,13 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/B. Teoría de categorías.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/C. Números p-adicos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4 Números Reales.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.5 Números Complejos.md",
+    "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4 Números Reales y Complejos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.3 Números Racionales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.1 Números Naturales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4 Homomorfismos.md",
@@ -239,11 +244,6 @@
     "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
     "Apuntes/Funciones de una Variable/5. Límites de funciones.md",
     "Apuntes/Funciones de una Variable/4. Topoloigía en los reales.md",
-    "Apuntes/Funciones de una Variable/3. Límites infinitos y la recta real ampliada.md",
-    "Apuntes/Funciones de una Variable/2. Números reales.md",
-    "Apuntes/Funciones de una Variable/1. Sucesiones y Construcción de los Números Reales.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.4 Cardinalidad.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5. Numeros naturales, enteros y racionales..md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 2",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
