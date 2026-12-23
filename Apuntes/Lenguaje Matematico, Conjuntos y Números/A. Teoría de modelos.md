@@ -1,3 +1,5 @@
+> Fuentes: Peter J. Cameron. Sets, Logic and Categories
+
 ## Sistemas formales
 
 Un **sistema formal** está compuesto de varias partes:
