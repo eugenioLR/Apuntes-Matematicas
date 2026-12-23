@@ -88,7 +88,7 @@ $$
 
 **Teorema:** Dado $\varphi$ que se deduce de $\Sigma \cup \lbrace\psi\rbrace$, entonces $(\psi \to \varphi)$ se deduce de $\Sigma$.
 
-## Corrección y completitud
+### Corrección y completitud
 
 En este contexto, cuando hablamos de **corrección** decimos que todas las fórmulas demostrables desde $\Sigma$ son ciertas (se les asigna el valor de verdad $\mathrm{V}$) siempre que lo sean las de $\Sigma$, y **completitud** es que toda consecuencia lógica de $\Sigma$ puede ser demostrada desde $\Sigma$.
 
@@ -97,4 +97,6 @@ En lógica proposicional, decir que una fórmula es una consecuencia lógica de 
 **Teorema de completitud y corrección proposicional:**
 - Una fórmula es tautológica si y solo si es un teorema.
 - Una fórmula es una consecuencia lógica de $\Sigma$ si y solo si se puede demostrar de $\Sigma$.
-- $\Sigma$ es consistente si y solo si existe una evaluación $\mathrm{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$.
+- $\Sigma$ es consistente si y solo si existe una evaluación $\operatorname{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$.
+
+## Lógica de primer orden

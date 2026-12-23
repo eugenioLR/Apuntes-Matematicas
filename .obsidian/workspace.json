@@ -25,14 +25,17 @@
             "id": "13da54710768d640",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
-                "bFile": "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
-                "aRef": ""
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "diff",
-              "title": "Diff: 1.2 Método de Gauss, Equivalencias y Rango  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "A. Teoría de modelos"
             }
           }
         ],
@@ -175,6 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
