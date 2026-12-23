@@ -20,7 +20,7 @@ Ya estudiado, nos centraremos en detalles referentes a su sistema formal.
 
 > **Relacionado:** conectores, tablas de verdad y tautologías en [[1. Lógica proposicional]].
 
-Tendremos un conjunto de **variables proposicionales** $\{p_0, p_1, \cdots\}$ comúnmente llamadas por letras $p, q$, etc., **conectores lógicos** $\{\land, \lor, \to, \leftrightarrow, \neg\}$ y **paréntesis** $\{), (\}$.
+Tendremos un conjunto de **variables proposicionales** $\lbrace p_0, p_1, \cdots\rbrace$ comúnmente llamadas por letras $p, q$, etc., **conectores lógicos** $\lbrace\land, \lor, \to, \leftrightarrow, \neg\rbrace$ y **paréntesis** $\lbrace), (\rbrace$.
 
 Una variable proposicional es una fórmula. 
 
@@ -54,9 +54,9 @@ Si tenemos $((\neg p) \leftrightarrow ((q \land r) \lor p))$, se representará c
 \end{document}
 ```
 
-Además, a cada fórmula se le puede asignar un valor de verdad $\{\mathrm{V}, \mathrm{F}\}$, para formalizarlo, definimos la **función de evaluación lógica** que asigna cada fórmula a un único valor de verdad. Esto se hace primero asignando a cada variable un valor de verdad, y aplicando en cada conector las reglas de su tabla de verdad.
+Además, a cada fórmula se le puede asignar un valor de verdad $\lbrace\mathrm{V}, \mathrm{F}\rbrace$, para formalizarlo, definimos la **función de evaluación lógica** que asigna cada fórmula a un único valor de verdad. Esto se hace primero asignando a cada variable un valor de verdad, y aplicando en cada conector las reglas de su tabla de verdad.
 
-Decimos que una fórmula $\varphi$ es una **consecuencia lógica** del conjunto de fórmulas $\Sigma$ si todas las posibles evaluaciones $\operatorname{ev}$ que tienen $\operatorname{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$ tienen también $\operatorname{ev}(\varphi) = \mathrm{V}$. En definitiva, una función de evaluación tiene la forma $\operatorname{ev}: \Sigma \to \{\mathrm{V}, \mathrm{F}\}$, y cada fórmula define una función de verdad $\{\mathrm{V}, \mathrm{F}\}^n \to \{\mathrm{V}, \mathrm{F}\}$ cuando hay $n$ variables lógicas.
+Decimos que una fórmula $\varphi$ es una **consecuencia lógica** del conjunto de fórmulas $\Sigma$ si todas las posibles evaluaciones $\mathrm{ev}$ que tienen $\mathrm{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$ tienen también $\mathrm{ev}(\varphi) = \mathrm{V}$. En definitiva, una función de evaluación tiene la forma $\mathrm{ev}: \Sigma \to \lbrace\mathrm{V}, \mathrm{F}\rbrace$, y cada fórmula define una función de verdad $\lbrace\mathrm{V}, \mathrm{F}\rbrace^n \to \lbrace\mathrm{V}, \mathrm{F}\rbrace$ cuando hay $n$ variables lógicas.
 
 Respecto a los axiomas, hay tres esquemas de axiomas:
 - **(A1)** $(\varphi \to (\psi \to \varphi))$
@@ -68,13 +68,14 @@ Donde cada una será un axioma para cada posible elección de fórmulas $\varphi
 Tenemos una única regla de inferencia:
 - **Modus ponens**: de las fórmulas $\varphi$ y $(\varphi \to \psi)$ se deduce $\psi$.
 
-Una demostración de la fórmula $\varphi$ desde $\Sigma$ implica la inferencia de fórmulas de $\Sigma$ hasta $\varphi$, formando el nuevo conjunto de fórmulas $\Sigma' = \Sigma \cup \{\varphi\}$.
+Una demostración de la fórmula $\varphi$ desde $\Sigma$ implica la inferencia de fórmulas de $\Sigma$ hasta $\varphi$, formando el nuevo conjunto de fórmulas $\Sigma' = \Sigma \cup \lbrace\varphi\rbrace$.
 
 Cuando se escribe una demostración formal, se usa el símbolo $\vdash$ que indica que la fórmula ha sido demostrada. Por ejemplo, el siguiente metateorema:
 
 **Teorema:** Dada la fórmula $\varphi$, la fórmula $(\varphi \to \varphi)$ es un teorema en lógica proposicional.
 
 **Demostración:**
+
 $$
 \begin{array}{ll}
 \vdash ((\varphi \to ((\varphi \to \varphi) \to \varphi)) \to ((\varphi \to (\varphi \to \varphi)) \to (\varphi \to \varphi))) & [\text{(A2) con } \varphi = \theta \text{ y } \psi = (\varphi \to \varphi)] \\
@@ -85,7 +86,7 @@ $$
 \end{array}
 $$
 
-**Teorema:** Dado $\varphi$ que se deduce de $\Sigma \cup \{\psi\}$, entonces $(\psi \to \varphi)$ se deduce de $\Sigma$.
+**Teorema:** Dado $\varphi$ que se deduce de $\Sigma \cup \lbrace\psi\rbrace$, entonces $(\psi \to \varphi)$ se deduce de $\Sigma$.
 
 ## Corrección y completitud
 
@@ -96,4 +97,4 @@ En lógica proposicional, decir que una fórmula es una consecuencia lógica de 
 **Teorema de completitud y corrección proposicional:**
 - Una fórmula es tautológica si y solo si es un teorema.
 - Una fórmula es una consecuencia lógica de $\Sigma$ si y solo si se puede demostrar de $\Sigma$.
-- $\Sigma$ es consistente si y solo si existe una evaluación $\operatorname{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$.
+- $\Sigma$ es consistente si y solo si existe una evaluación $\mathrm{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$.

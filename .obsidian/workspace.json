@@ -25,17 +25,14 @@
             "id": "13da54710768d640",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "aFile": "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
+                "bFile": "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "A. Teoría de modelos"
+              "icon": "diff",
+              "title": "Diff: 1.2 Método de Gauss, Equivalencias y Rango  (Working Tree)"
             }
           }
         ],
@@ -178,7 +175,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/B. Teoría de categorías.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,6 +214,8 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
+    "formulas-github.patch",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2 Anillos y Cuerpos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 4",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 5/Demostración - Relación de equivalencia en la construcción de Z.md",
@@ -250,12 +248,10 @@
     "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/C. Números p-adicos.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/B. Teoría de categorías.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 2",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
     "media/3.3 composición.svg",
-    "media",
-    "extra/Teoría de categorías.md.tmp.98666.fc9c3a2b638a"
+    "media"
   ]
 }
