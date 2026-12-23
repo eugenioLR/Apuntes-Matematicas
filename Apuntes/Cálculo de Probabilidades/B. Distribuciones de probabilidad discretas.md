@@ -47,7 +47,7 @@ $$ \mathbb{E}[X] = \frac{1}{p} \qquad \operatorname{Var}(X) = \frac{1-p}{p^2} $$
 $$ P\{X > m + n \mid X > m\} = P\{X > n\} $$
   Haber fallado $m$ veces no cambia lo que queda por esperar. Es la única distribución en $\mathbb{N}$ con esta propiedad.
 
-> **Relacionado:** Que las probabilidades sumen $1$ es la serie geométrica de razón $1 - p$. Véase [[14. Series de números reales]].
+> **Relacionado:** Que las probabilidades sumen $1$ es la serie geométrica de razón $1 - p$. Véase [[11. Series de números reales]].
 
 > [!warning] Cuidado
 > Algunos textos definen la geométrica como el número de **fracasos** antes del primer éxito, $Y = X - 1$, con soporte $\{0, 1, \cdots\}$, $P\{Y = k\} = (1-p)^k p$ y $\mathbb{E}[Y] = \frac{1-p}{p}$. Conviene comprobar qué convenio usa cada enunciado.
@@ -86,7 +86,7 @@ $$ \binom{n}{k} p_n^k (1 - p_n)^{n-k} \longrightarrow e^{-\lambda} \frac{\lambda
   En la práctica, $\operatorname{Bin}(n, p) \approx \operatorname{Poisson}(np)$ para $n$ grande y $p$ pequeño.
 - **Reproductividad:** Si $X \sim \operatorname{Poisson}(\lambda)$ e $Y \sim \operatorname{Poisson}(\mu)$ son independientes, $X + Y \sim \operatorname{Poisson}(\lambda + \mu)$.
 
-> **Relacionado:** El límite usa $\left(1 - \frac{\lambda}{n}\right)^n \to e^{-\lambda}$ y la serie exponencial. Véase [[14. Series de números reales]].
+> **Relacionado:** El límite usa $\left(1 - \frac{\lambda}{n}\right)^n \to e^{-\lambda}$ y la serie exponencial. Véase [[11. Series de números reales]].
 
 ## Resumen
 | Distribución | Modela | $P\{X = k\}$ | $\mathbb{E}[X]$ | $\operatorname{Var}(X)$ |

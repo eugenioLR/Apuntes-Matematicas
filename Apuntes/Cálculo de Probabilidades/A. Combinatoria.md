@@ -12,7 +12,7 @@ Si no son disjuntos, se usa el **principio de inclusión-exclusión** (análogo 
 Si una tarea se realiza en $k$ etapas sucesivas, y la etapa $i$-ésima admite $n_i$ maneras (independientemente de lo elegido en las anteriores), el total es $n_1 \cdot n_2 \cdots n_k$. En términos de conjuntos:
 $$ |A_1 \times A_2 \times \cdots \times A_k| = \prod_{i=1}^k |A_i| $$
 
-> **Relacionado:** Producto cartesiano y $n$-tuplas en [[2.3. Producto Cartesiano y Relaciones]].
+> **Relacionado:** Producto cartesiano y $n$-tuplas en [[2.3 Producto Cartesiano y Relaciones]].
 
 > [!info] Clave
 > Para clasificar un problema de recuento hay que preguntarse: **¿importa el orden?** y **¿se pueden repetir elementos?**
@@ -84,14 +84,14 @@ $$ \binom{m+n}{k} = \sum_{j=0}^k \binom{m}{j}\binom{n}{k-j} $$
 - **Suma por columna (hockey-stick):**
 $$ \sum_{j=k}^n \binom{j}{k} = \binom{n+1}{k+1} $$
 
-> **Relacionado:** Conjunto potencia en [[2.2. Introducción a la Lógica de Primer Orden]] y principio de inducción en [[5. Números Naturales]].
+> **Relacionado:** Conjunto potencia en [[2.2 Introducción a la Lógica de Primer Orden]] y principio de inducción en [[5.1 Números Naturales]].
 
 ### Binomio de Newton
 Para $x, y$ en un anillo conmutativo y $n \in \mathbb{N}$:
 $$ (x+y)^n = \sum_{k=0}^n \binom{n}{k} x^k y^{n-k} $$
 Al desarrollar el producto de $n$ factores $(x+y)$, el monomio $x^k y^{n-k}$ aparece tantas veces como formas de elegir los $k$ factores que aportan $x$. Con $x = y = 1$ y con $x = -1, y = 1$ se obtienen las dos sumas anteriores.
 
-> **Relacionado:** Anillos conmutativos en [[4.2. Anillos y Cuerpos]].
+> **Relacionado:** Anillos conmutativos en [[4.2 Anillos y Cuerpos]].
 
 ## Coeficientes multinomiales
 Generalizan el coeficiente binomial al reparto de $n$ elementos distintos en $k$ grupos etiquetados de tamaños $n_1, \cdots, n_k$ con $n_1 + \cdots + n_k = n$:

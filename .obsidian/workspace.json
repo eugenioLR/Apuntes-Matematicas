@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/6. Números Enteros.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6. Números Enteros"
+              "title": "5.2 Números Enteros"
             }
           },
           {
@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/8. Números Reales y Complejos.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "8. Números Reales y Complejos"
+              "title": "5.4. Números Reales y Complejos"
             }
           }
         ],
@@ -135,7 +135,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4. Axiomas de Zermelo-Fraenkel (ZF).md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4 Axiomas de Zermelo-Fraenkel (ZF).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -178,7 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/8. Números Reales y Complejos.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,32 +218,32 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
-    "Apuntes/Funciones de una Variable/7. Topoloigía en los reales.md",
-    "Apuntes/Funciones de una Variable/8. Límites de funciones.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/8. Números Reales y Complejos.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/7. Números Racionales.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1. Teoría básica de Conjuntos.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/6. Números Enteros.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.3 Números Racionales.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.1 Números Naturales.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4 Homomorfismos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.3 Estructuras algebraicas ordenadas.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2 Anillos y Cuerpos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.1 Operaciones internas y Grupos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4 Axiomas de Zermelo-Fraenkel (ZF).md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3 Producto Cartesiano y Relaciones.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2 Introducción a la Lógica de Primer Orden.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1 Teoría básica de Conjuntos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
+    "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
+    "Apuntes/Funciones de una Variable/11. Series de números reales.md",
+    "Apuntes/Funciones de una Variable/10. Límites superior e inferior de una sucesion.md",
+    "Apuntes/Funciones de una Variable/9. Fórmula de Taylor.md",
+    "Apuntes/Funciones de una Variable/8. Funciones derivables en intervalos.md",
+    "Apuntes/Funciones de una Variable/7. Funciones derivables.md",
+    "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
+    "Apuntes/Funciones de una Variable/5. Límites de funciones.md",
+    "Apuntes/Funciones de una Variable/4. Topoloigía en los reales.md",
+    "Apuntes/Funciones de una Variable/3. Límites infinitos y la recta real ampliada.md",
+    "Apuntes/Funciones de una Variable/2. Números reales.md",
+    "Apuntes/Funciones de una Variable/1. Sucesiones y Construcción de los Números Reales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.4 Cardinalidad.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5. Números Naturales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5. Numeros naturales, enteros y racionales..md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Z es un anillo ordenado.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Relación de equivalencia en la construcción de Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Isomorfismo entre N y Z+.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Propiedades básicas de los anillos.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Elemento neutro del producto en Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Elemento neutro de la suma en Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Asociatividad del producto en Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Monotonía de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Propiedad 1 de la potenciación en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Propiedad 3 de la potenciación en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Propiedad 2 de la potenciación en N.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 1/Demostración - No existe natural menor que 1.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 1/Demostración - Conmutatividad de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Propiedades del orden en anillos.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Elemento inverso de la suma en Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Distributividad en Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Conmutatividad del producto en Z.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 2",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
