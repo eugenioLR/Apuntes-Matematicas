@@ -27,15 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
-                "mode": "source",
+                "file": "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "A. Teoría de modelos"
+              "title": "2.2 Factorizaciones LU, LDU y LDL"
             }
           }
         ],
@@ -178,7 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
+                "file": "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
