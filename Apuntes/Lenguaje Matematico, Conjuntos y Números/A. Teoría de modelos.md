@@ -22,7 +22,9 @@ Ya estudiado, nos centraremos en detalles referentes a su sistema formal.
 
 Tendremos un conjunto de **variables proposicionales** $\{p_0, p_1, \cdots\}$ comúnmente llamadas por letras $p, q$, etc., **conectores lógicos** $\{\land, \lor, \to, \leftrightarrow, \neg\}$ y **paréntesis** $\{), (\}$.
 
-Una variable proposicional es una fórmula. Si $\varphi$ y $\psi$ son fórmulas, entonces también lo son:
+Una variable proposicional es una fórmula. 
+
+Si $\varphi$ y $\psi$ son fórmulas, entonces también lo son:
 - $(\neg \varphi)$
 - $(\varphi \lor \psi)$
 - $(\varphi \land \psi)$
