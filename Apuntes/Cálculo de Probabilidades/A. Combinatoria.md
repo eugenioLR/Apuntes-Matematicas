@@ -84,7 +84,7 @@ $$ \binom{m+n}{k} = \sum_{j=0}^k \binom{m}{j}\binom{n}{k-j} $$
 - **Suma por columna (hockey-stick):**
 $$ \sum_{j=k}^n \binom{j}{k} = \binom{n+1}{k+1} $$
 
-> **Relacionado:** Conjunto potencia en [[2.2. Introducción a la Lógica de Primer Orden]] y principio de inducción en [[1. Números Naturales]].
+> **Relacionado:** Conjunto potencia en [[2.2. Introducción a la Lógica de Primer Orden]] y principio de inducción en [[5. Números Naturales]].
 
 ### Binomio de Newton
 Para $x, y$ en un anillo conmutativo y $n \in \mathbb{N}$:
