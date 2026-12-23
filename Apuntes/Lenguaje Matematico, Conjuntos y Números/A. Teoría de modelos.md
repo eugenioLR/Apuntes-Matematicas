@@ -54,7 +54,7 @@ Si tenemos $((\neg p) \leftrightarrow ((q \land r) \lor p))$, se representará c
 
 Además, a cada fórmula se le puede asignar un valor de verdad $\{\mathrm{V}, \mathrm{F}\}$, para formalizarlo, definimos la **función de evaluación lógica** que asigna cada fórmula a un único valor de verdad. Esto se hace primero asignando a cada variable un valor de verdad, y aplicando en cada conector las reglas de su tabla de verdad.
 
-Decimos que una fórmula $\varphi$ es una **consecuencia lógica** del conjunto de fórmulas $\Sigma$ si todas las posibles evaluaciones $\operatorname{ev}$ que tienen $\operatorname{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$ tienen también $\operatorname{ev}(\varphi) = \mathrm{V}$. En definitiva, una función de evaluación tiene la forma $\operatorname{ev}: \{\text{fórmulas}\} \to \{\mathrm{V}, \mathrm{F}\}$, y cada fórmula define una función de verdad $\{\mathrm{V}, \mathrm{F}\}^n \to \{\mathrm{V}, \mathrm{F}\}$ cuando hay $n$ variables lógicas.
+Decimos que una fórmula $\varphi$ es una **consecuencia lógica** del conjunto de fórmulas $\Sigma$ si todas las posibles evaluaciones $\operatorname{ev}$ que tienen $\operatorname{ev}(\sigma) = \mathrm{V}$ para todo $\sigma \in \Sigma$ tienen también $\operatorname{ev}(\varphi) = \mathrm{V}$. En definitiva, una función de evaluación tiene la forma $\operatorname{ev}: \Sigma \to \{\mathrm{V}, \mathrm{F}\}$, y cada fórmula define una función de verdad $\{\mathrm{V}, \mathrm{F}\}^n \to \{\mathrm{V}, \mathrm{F}\}$ cuando hay $n$ variables lógicas.
 
 Respecto a los axiomas, hay tres esquemas de axiomas:
 - **(A1)** $(\varphi \to (\psi \to \varphi))$
