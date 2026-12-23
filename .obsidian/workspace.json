@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
+                "file": "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.4. Números Reales y Complejos"
+              "title": "3.2 Rango, subespacios y cambios de base"
             }
           }
         ],
@@ -178,7 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
+                "file": "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,8 +218,9 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.3 Números Racionales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4 Números Reales y Complejos.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.3 Números Racionales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.1 Números Naturales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4 Homomorfismos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.3 Estructuras algebraicas ordenadas.md",
@@ -229,7 +230,6 @@
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3 Producto Cartesiano y Relaciones.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2 Introducción a la Lógica de Primer Orden.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1 Teoría básica de Conjuntos.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4. Números Reales y Complejos.md",
     "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
     "Apuntes/Funciones de una Variable/11. Series de números reales.md",
     "Apuntes/Funciones de una Variable/10. Límites superior e inferior de una sucesion.md",
