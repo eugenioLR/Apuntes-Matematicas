@@ -13,7 +13,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Unicidad del límite de una sucesión.md",
+                "file": "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "6. Funciones continuas"
+            }
+          },
+          {
+            "id": "824b99fa90bd95c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apuntes/Funciones de una Variable/2. Números reales.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Demostración - Unicidad del límite de una sucesión"
+              "title": "2. Números reales"
             }
           }
         ]
@@ -203,9 +220,12 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 5/Demostración - Asociatividad de la suma en N.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Unicidad del límite de una sucesión.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Bolzano.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Convergencia de sucesiones monótonas.md",
+    "Apuntes/Funciones de una Variable/2. Números reales.md",
     "Apuntes/Funciones de una Variable/1. Sucesiones y Construcción de los Números Reales.md",
+    "Apuntes/Funciones de una Variable/Demostraciones/Tema 1/Demostración - Unicidad del límite de una sucesión.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 5/Demostración - Asociatividad de la suma en N.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
     "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
     "Apuntes/Algebra Lineal/1.1 Mátrices y Operaciones Básicas.md",
@@ -221,7 +241,6 @@
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 11",
     "Apuntes/Funciones de una Variable/11. Series de números reales.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema de Rolle.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Bolzano.md",
     "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Weierstrass.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6",
@@ -229,9 +248,7 @@
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8",
     "Apuntes/Funciones de una Variable/4. Topoloigía en los reales.md",
     "Apuntes/Funciones de una Variable/3. Límites infinitos y la recta real ampliada.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Convergencia de sucesiones monótonas.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 2",
-    "Apuntes/Funciones de una Variable/2. Números reales.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 1",
     "Apuntes/Funciones de una Variable/Demostraciones",
     "Apuntes/Funciones de una Variable/Untitled.md",
