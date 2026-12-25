@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
+                "file": "Apuntes/Cálculo de Probabilidades/5. Análisis descriptivo de las distribuciones de probabilidad.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "6. Funciones continuas"
+              "title": "5. Análisis descriptivo de las distribuciones de probabilidad"
             }
           },
           {
@@ -220,6 +220,12 @@
   },
   "active": "13da54710768d640",
   "lastOpenFiles": [
+    "Apuntes/Cálculo de Probabilidades/4. Variables aleatorias y esperanza.md",
+    "Apuntes/Cálculo de Probabilidades/5. Análisis descriptivo de las distribuciones de probabilidad.md",
+    "Apuntes/Cálculo de Probabilidades/transcripciones/10. Análisis descriptivo de las distribuciones de probabilidad.md",
+    "Apuntes/Cálculo de Probabilidades/transcripciones/9. Esperanza matemática.md",
+    "Apuntes/Funciones de una Variable/7. Funciones derivables.md",
+    "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Bolzano.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 2/Demostración - Convergencia de sucesiones monótonas.md",
     "Apuntes/Funciones de una Variable/2. Números reales.md",
@@ -234,26 +240,20 @@
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2 Anillos y Cuerpos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 4",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 5/Demostración - Relación de equivalencia en la construcción de Z.md",
-    "Apuntes/Funciones de una Variable/7. Funciones derivables.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema del valor medio.md",
     "Apuntes/Funciones de una Variable/8. Funciones derivables en intervalos.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 11/Demostración - Criterio del cociente.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 11",
     "Apuntes/Funciones de una Variable/11. Series de números reales.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema de Rolle.md",
-    "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Weierstrass.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Condición necesaria de extremo local (Teorema de Fermat).md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8",
     "Apuntes/Funciones de una Variable/4. Topoloigía en los reales.md",
-    "Apuntes/Funciones de una Variable/3. Límites infinitos y la recta real ampliada.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 2",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 1",
     "Apuntes/Funciones de una Variable/Demostraciones",
-    "Apuntes/Funciones de una Variable/Untitled.md",
-    "Apuntes/Funciones de una Variable/9. Fórmula de Taylor.md",
-    "Apuntes/Funciones de una Variable/10. Límites superior e inferior de una sucesion.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 2",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
