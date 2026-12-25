@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Cálculo de Probabilidades/transcripciones/10. Análisis descriptivo de las distribuciones de probabilidad.md",
-                "mode": "preview",
+                "file": "Apuntes/Algebra Lineal/4.4 El espacio dual.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "10. Análisis descriptivo de las distribuciones de probabilidad"
+              "title": "4.4 El espacio dual"
             }
           }
         ]
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Apuntes/Cálculo de Probabilidades/transcripciones/10. Análisis descriptivo de las distribuciones de probabilidad.md",
+                "file": "Apuntes/Algebra Lineal/4.4 El espacio dual.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,7 +183,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -203,8 +203,12 @@
   },
   "active": "824b99fa90bd95c8",
   "lastOpenFiles": [
-    "Apuntes/Cálculo de Probabilidades/5. Análisis descriptivo de las distribuciones de probabilidad.md",
+    "Apuntes/Algebra Lineal/4.3 Proyecciones y simetrías.md",
+    "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
+    "Apuntes/Algebra Lineal/4.1 Aplicaciones lineales.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/10. Análisis descriptivo de las distribuciones de probabilidad.md",
+    "Apuntes/Cálculo de Probabilidades/5. Análisis descriptivo de las distribuciones de probabilidad.md",
+    "Apuntes/Cálculo de Probabilidades/transcripciones/9. Esperanza matemática.md",
     "Apuntes/Funciones de una Variable/2. Números reales.md",
     "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
     "Apuntes/Cálculo de Probabilidades/A. Combinatoria.md",
@@ -213,7 +217,6 @@
     "Apuntes/Cálculo de Probabilidades/transcripciones/4. Formula de inclusión-exclusión.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/3. Asignacion de Probabilidades.md",
     "Apuntes/Cálculo de Probabilidades/4. Variables aleatorias y esperanza.md",
-    "Apuntes/Cálculo de Probabilidades/transcripciones/9. Esperanza matemática.md",
     "Apuntes/Funciones de una Variable/7. Funciones derivables.md",
     "Apuntes/Funciones de una Variable/6. Funciones continuas.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Bolzano.md",
@@ -228,9 +231,6 @@
     "formulas-github.patch",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2 Anillos y Cuerpos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 4",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 5/Demostración - Relación de equivalencia en la construcción de Z.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema del valor medio.md",
-    "Apuntes/Funciones de una Variable/8. Funciones derivables en intervalos.md",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 11",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 6",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 8",
