@@ -33,8 +33,6 @@ $$\mathbb{E}[X] = np \qquad \mathrm{Var}(X) = np(1-p)$$
 
 - **Reproductividad:** Si $X \sim \mathrm{Bin}(n, p)$ e $Y \sim \mathrm{Bin}(m, p)$ son independientes, $X + Y \sim \mathrm{Bin}(n + m, p)$.
 
-> **Relacionado:** Repeticiones independientes y espacio producto en [[3. Probabilidad condicionada e independencia]].
-
 ## Geométrica
 **Modela:** El número de ensayos de Bernoulli independientes necesarios hasta obtener el **primer éxito** (por ejemplo, lanzar un dado hasta sacar un $6$).
 
