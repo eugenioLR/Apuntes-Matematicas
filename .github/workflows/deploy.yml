@@ -2,7 +2,7 @@ name: Deploy Quartz site to GitHub Pages
 
 on:
   push:
-    branches: [webpage]   # cámbialo si tu rama se llama de otra forma
+    branches: [main]
   workflow_dispatch:
 
 permissions:
