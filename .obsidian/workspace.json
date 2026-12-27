@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
+                "file": "Apuntes/Lenguaje Matematico, Conjuntos y Números/A. Teoría de modelos.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "12. Series de números reales II"
+              "title": "A. Teoría de modelos"
             }
           }
         ]
@@ -201,8 +201,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ea5b5a1e60f30916",
+  "active": "dbe390a1088c9d73",
   "lastOpenFiles": [
+    "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
     "Apuntes/Funciones de una Variable/11. Series de números reales.md",
     "Apuntes/Funciones de una Variable/4. Topoloigía en los reales.md",
     "Apuntes/Funciones de una Variable/2. Números reales.md",
@@ -221,7 +222,6 @@
     "file:/home/eugeniolr/Downloads/10. Análisis descriptivo de las distribuciones de probabilidad.md",
     "Apuntes/Algebra Lineal/4.1 Aplicaciones lineales.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/9. Esperanza matemática.md",
-    "Apuntes/Funciones de una Variable/12. Series de números reales II.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/2. Modelo matemático de la probabilidad.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/5. Extensiones del modelo matemático.md",
     "Apuntes/Cálculo de Probabilidades/transcripciones/4. Formula de inclusión-exclusión.md",

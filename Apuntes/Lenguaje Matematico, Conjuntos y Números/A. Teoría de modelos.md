@@ -22,9 +22,9 @@ Ya estudiado, nos centraremos en detalles referentes a su sistema formal.
 
 Tendremos un conjunto de **variables proposicionales** $\lbrace p_0, p_1, \cdots\rbrace$ comúnmente llamadas por letras $p, q$, etc., **conectores lógicos** $\lbrace\land, \lor, \to, \leftrightarrow, \neg\rbrace$ y **paréntesis** $\lbrace), (\rbrace$.
 
-Una variable proposicional es una fórmula. 
+Una variable proposicional es una **fórmula**. 
 
-Si $\varphi$ y $\psi$ son fórmulas, entonces también lo son:
+Si $\varphi$ y $\psi$ son **fórmulas**, entonces también lo son:
 - $(\neg \varphi)$
 - $(\varphi \lor \psi)$
 - $(\varphi \land \psi)$
@@ -78,8 +78,8 @@ Cuando se escribe una demostración formal, se usa el símbolo $\vdash$ que indi
 
 $$
 \begin{array}{ll}
-\vdash ((\varphi \to ((\varphi \to \varphi) \to \varphi)) \to ((\varphi \to (\varphi \to \varphi)) \to (\varphi \to \varphi))) & [\text{(A2) con } \varphi = \theta \text{ y } \psi = (\varphi \to \varphi)] \\
-\vdash (\varphi \to ((\varphi \to \varphi) \to \varphi)) & [\text{(A1) con } \varphi = \varphi \text{ y } \psi = (\varphi \to \varphi)] \\
+\vdash ((\varphi \to ((\varphi \to \varphi) \to \varphi)) \to ((\varphi \to (\varphi \to \varphi)) \to (\varphi \to \varphi))) & [\text{(A2) con } \theta = \varphi \text{ y } \psi = (\varphi \to \varphi)] \\
+\vdash (\varphi \to ((\varphi \to \varphi) \to \varphi)) & [\text{(A1) con }\psi = (\varphi \to \varphi)] \\
 \vdash ((\varphi \to (\varphi \to \varphi)) \to (\varphi \to \varphi)) & [\text{Modus ponens}] \\
 \vdash (\varphi \to (\varphi \to \varphi)) & [\text{(A1) con } \varphi = \psi] \\
 \vdash (\varphi \to \varphi) & [\text{Modus ponens}]
