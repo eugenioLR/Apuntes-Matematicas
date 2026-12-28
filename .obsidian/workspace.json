@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apuntes/index.md",
+                "file": "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas y Subespacios.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "3.3 Ecuaciones paramétricas e implícitas y Subespacios"
             }
           }
         ]
@@ -201,14 +201,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ea5b5a1e60f30916",
+  "active": "dbe390a1088c9d73",
   "lastOpenFiles": [
+    "Apuntes/Algebra Lineal/4.1 Aplicaciones lineales.md",
+    "Apuntes/Algebra Lineal/4.2 Matriz de una aplicación lineal.md",
+    "Apuntes/Algebra Lineal/4.3 Proyecciones y simetrías.md",
+    "Apuntes/Algebra Lineal/4.4 El espacio dual.md",
+    "Apuntes/Algebra Lineal/3.3 Ecuaciones paramétricas e implícitas y Subespacios.md",
+    "Apuntes/Algebra Lineal/3.2 Rango, subespacios y cambios de base.md",
+    "Apuntes/Algebra Lineal/3.1 Espacios vectoriales.md",
+    "Apuntes/Algebra Lineal/2.2 Factorizaciones LU, LDU y LDL.md",
+    "Apuntes/Algebra Lineal/2.1 Sistemas lineales.md",
+    "Apuntes/Algebra Lineal/1.1 Mátrices y Operaciones Básicas.md",
+    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.1 Números Naturales.md",
+    "Apuntes/Algebra Lineal/1.2 Método de Gauss, Equivalencias y Rango.md",
+    "Apuntes/index.md",
     "Apuntes/Análisis numérico matricial e interpolación",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.4 Números Reales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.5 Números Complejos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.3 Números Racionales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.2 Números Enteros.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/5.1 Números Naturales.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.4 Homomorfismos.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.3 Estructuras algebraicas ordenadas.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/4.2 Anillos y Cuerpos.md",
@@ -218,17 +230,6 @@
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.2 Relaciones de orden.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/3.1 Relaciones de equivalencia.md",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.4 Axiomas de Zermelo-Fraenkel (ZF).md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.3 Producto Cartesiano y Relaciones.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.2 Introducción a la Lógica de Primer Orden.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/2.1 Teoría básica de Conjuntos.md",
-    "Apuntes/Lenguaje Matematico, Conjuntos y Números/1. Lógica proposicional.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 11/Demostración - Criterio del cociente.md",
-    "Apuntes/Funciones de una Variable/1. Sucesiones y Construcción de los Números Reales.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema del valor medio.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Teorema de Rolle.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 8/Demostración - Condición necesaria de extremo local (Teorema de Fermat).md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Weierstrass.md",
-    "Apuntes/Funciones de una Variable/Demostraciones/Tema 6/Demostración - Teorema de Bolzano.md",
     "formulas-github.patch",
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 4",
     "Apuntes/Funciones de una Variable/Demostraciones/Tema 11",
@@ -240,7 +241,6 @@
     "Apuntes/Lenguaje Matematico, Conjuntos y Números/Demostraciones/Tema 2",
     "media/3.3 factorización canónica.svg",
     "media/3.3 factorización.svg",
-    "media/3.3 composición.svg",
-    "media"
+    "media/3.3 composición.svg"
   ]
 }
